@@ -25,7 +25,8 @@ dependencies = [
     "pyyaml>=6.0",
     "pydantic>=2.13.5",
     "simpleeval>=1.0",
-    "tabulate>=0.9"
+    "tabulate>=0.9",
+    "pytest>=9"
 ]
 
 [project.scripts]
