@@ -16,7 +16,7 @@ noise:
 
 sweeps:
   - id: threshold_sweep
-    distances: [3, 5, 7, 9, 11, 13]
+    distances: [3, 5, 7]
     basis: [X, Z]
     p:
       mode: linspace
@@ -33,14 +33,14 @@ sweeps:
 
 sampling:
   decoder: bp
-  max_shots: 500000
-  max_errors: 5000
+  max_shots: 100000
+  max_errors: 1000
   max_batch_size: 2048
   workers: 4
 
 threshold:
   source_sweep: threshold_sweep
-  distances: [9, 11, 13]
+  distances: [3, 5, 7]
   x_window: 0.01
   nu_0: 1.5
 
