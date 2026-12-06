@@ -35,7 +35,7 @@ From `results/*/threshold.csv` and [results/stats.txt](results/stats.txt) (A1's 
 
 | Noise | Decoder | p_th (%) | ν | χ²_red | Ratio to MWPM | Compare against |
 |---|---|---|---|---|---|---|
-| Depolarizing | `mwpm` (A1) | 15.090 ± 0.019 | 1.58 | 1.23 | — | Criger2018 Fig. 7 (14.952%) and Campos2026 (14.8%) |
+| Depolarizing | `mwpm` (A1) | 15.090 ± 0.019 | 1.58 | 1.23 | — | Criger2018 Fig. 7 (14.955%) and Campos2026 (14.8%) |
 | Depolarizing | `bp` | 17.657 ± 0.038 | 1.75 | 1.05 | 1.170 | Criger2018 (1.19 gain) |
 | Depolarizing | `uf` | 13.459 ± 0.018 | 1.61 | 1.03 | 0.892 | published range (0.83–0.966 gain) |
 | Independent Z | `mwpm` | 10.035 ± 0.015 | 1.59 | 1.21 | — | Criger2018 (9.97%), Campos2026 (10.0%) |

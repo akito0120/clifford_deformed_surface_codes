@@ -8,7 +8,7 @@ from cdsc.config import load_config
 
 RESULTS = Path(__file__).parent / "results"
 STATS = RESULTS / "stats.txt"
-CRIGER2018_P_TH = 14.95, 0.02  # %, Fig. 7 (top): 9.97 ± 0.01% at q, converted to p = 1.5q
+CRIGER2018_P_TH = 14.955, 0.015  # %, Fig. 7 (top): 9.97 ± 0.01% at q, converted to p = 1.5q
 
 
 def pl_pulls():

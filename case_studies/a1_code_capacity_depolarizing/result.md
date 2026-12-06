@@ -4,7 +4,7 @@
 
 | Key | Paper | Where | Value | Conditions |
 |---|---|---|---|---|
-| Criger2018 | B. Criger and I. Ashraf, "Multi-path summation for decoding 2D topological codes" [arXiv:1709.02154](https://arxiv.org/abs/1709.02154) | Fig. 7 (top), §4 | 9.97 ± 0.01%, i.e. 14.95 ± 0.02% at p = 1.5q | Rotated code, independent X and Z flips (probability q each), perfect measurement, MWPM with Manhattan-distance (unit) weights, d = 7, 11, 15, 19, 23, q = 0.08–0.13 (25 points) |
+| Criger2018 | B. Criger and I. Ashraf, "Multi-path summation for decoding 2D topological codes" [arXiv:1709.02154](https://arxiv.org/abs/1709.02154) | Fig. 7 (top), §4 | 9.97 ± 0.01%, i.e. 14.955 ± 0.015% at p = 1.5q | Rotated code, independent X and Z flips (probability q each), perfect measurement, MWPM with Manhattan-distance (unit) weights, d = 7, 11, 15, 19, 23, q = 0.08–0.13 (25 points) |
 | Criger2018 | (same) | Fig. 10 (top), §5 | 14.88 ± 0.02% | The same, with depolarizing noise, p = 0.13–0.18 (25 points) |
 | Campos2026 | J. A. Campos and K. R. Brown, "Clifford-deformed compass codes" [arXiv:2412.03808](https://arxiv.org/abs/2412.03808) | Table 1, ℓ = 2, η = 0.5 | 14.8%, one value for CSS and the deformed codes (uncertainty ≤ 0.8%) | Code capacity, PyMatching with weights log((1−p)/p), quadratic FSS fit, d = 11–19 (CSS) and 27–43 (deformed codes) |
 
@@ -50,7 +50,7 @@ From [results/threshold.csv](results/threshold.csv):
 ## Verdict
 
 - **Clifford invariance: pass.** The six series agree point by point and in p_th, and their DEMs have the same structure at every simulated distance.
-- **Criger2018 Fig. 7 (1.5 × (9.968 ± 0.012)% = 14.952 ± 0.018%): consistent within its stated uncertainty.**
+- **Criger2018 Fig. 7 (1.5 × (9.97 ± 0.01)% = 14.955 ± 0.015%): consistent within its stated uncertainty.**
 - **Criger2018 Fig. 10 (14.88%): consistent, with a different metric.**
   - Fig. 10 counts a failure of either logical operator.
   - The 0.08-point difference splits into the failure criterion, the p range and the fit method.
