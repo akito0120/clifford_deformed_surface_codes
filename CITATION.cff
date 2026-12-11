@@ -5,7 +5,7 @@ title: "clifford_deformed_surface_codes: A simulation framework for Clifford-def
 authors:
   - family-names: Yamaguchi
     given-names: Akito
-date-released: 2026-11-11
+date-released: 2026-12-11
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/akito0120/clifford_deformed_surface_codes"
